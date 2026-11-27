@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+vendor/
+composer.lock
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+*.tgz
