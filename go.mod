@@ -1,3 +1,3 @@
-module github.com/stagpunk/blupay-go
+module github.com/blupay-dev/blupay-go
 
 go 1.23

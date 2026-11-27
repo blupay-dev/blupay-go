@@ -6,7 +6,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/stagpunk/blupay-go"
+	"github.com/blupay-dev/blupay-go"
 )
 
 func main() {
