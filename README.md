@@ -2,6 +2,8 @@
 
 Version **0.1.1**. Requires Go 1.23+. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
+[BluPay website](https://blupay.me/)
+
 ## Install
 
 Install the tagged release from GitHub:
