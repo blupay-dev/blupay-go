@@ -1,21 +1,21 @@
 # BluPay SDK for Go
 
-Version **0.1.1**. Requires Go 1.23+. Uses BluPay's public v1 API at `https://blupay.me/api`.
+Version **0.1.2**. Requires Go 1.23+. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
 [BluPay website](https://blupay.me/)
 
 ## Install
 
-Install the tagged release from GitHub:
+From your Go module, install version 0.1.2.
 
 ```sh
-go get github.com/blupay-dev/blupay-go@v0.1.1
+go get github.com/blupay-dev/blupay-go@v0.1.2
 ```
 
-With the 0.1.1 source directory unpacked alongside your project:
+With the 0.1.2 source directory unpacked alongside your project:
 
 ```sh
-go mod edit -replace github.com/blupay-dev/blupay-go=./blupay-go && go get github.com/blupay-dev/blupay-go@v0.1.1
+go mod edit -replace github.com/blupay-dev/blupay-go=./blupay-go && go get github.com/blupay-dev/blupay-go@v0.1.2
 ```
 
 ## Create a test invoice
